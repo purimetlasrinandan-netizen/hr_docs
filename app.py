@@ -88,7 +88,7 @@ os.environ["GROQ_API_KEY"] = groq_api_key
 # ─────────────────────────────────────────────
 # CORPUS PATH — folder containing your 11 PDF files
 # ─────────────────────────────────────────────
-CORPUS_PATH = "./hr_docs/"   # <-- Put all 11 PDFs inside this folder
+CORPUS_PATH = "."   # <-- Put all 11 PDFs inside this folder
 
 # ─────────────────────────────────────────────
 # BUILD RAG PIPELINE (cached so it runs only once)
